@@ -105,7 +105,34 @@ h2{font-family:"Noto Serif KR",serif;font-size:24px;font-weight:700;line-height:
 .points b{display:block;margin-bottom:2px}
 .points span{color:var(--sub);font-size:15px}
 
-footer{padding:64px 0 88px;text-align:center}
+/* download */
+#download{border-bottom:none}
+.dl{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
+.dl ul{list-style:none;color:var(--sub);font-size:15px;margin-bottom:22px}
+.dl li{padding:3px 0}
+.dl li::before{content:"· ";color:var(--accent)}
+
+/* divider */
+.divider{display:flex;align-items:center;gap:16px;max-width:760px;margin:0 auto;padding:72px 20px 8px;color:var(--accent);font-size:13px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.5}
+
+/* our wedding */
+.ours{border-bottom:none}
+.ig{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:24px}
+.ig-head{display:flex;align-items:center;gap:18px}
+.ig-avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--accent-soft);box-shadow:0 0 0 1px var(--line)}
+.ig-handle{font-weight:700;font-size:17px}
+.ig-stats{font-size:14px;color:var(--sub);margin-top:2px}
+.ig-stats b{color:var(--ink);font-weight:600}
+.ig-name{font-weight:600;font-size:15px;margin-top:16px}
+.ig-bio{font-size:14px;color:var(--sub);line-height:1.6}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:20px 0 22px}
+.ig-grid a{display:block;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--accent-soft)}
+.ig-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.ig-grid a:hover img{transform:scale(1.04)}
+@media (max-width:560px){.ig,.dl{padding:20px}.ig-avatar{width:64px;height:64px}}
+
+footer{padding:64px 0 88px;text-align:center;border-top:1px solid var(--line)}
 footer .serif{font-size:20px;margin-bottom:10px}
 footer p{color:var(--sub);font-size:14px}
 footer .btns{justify-content:center;margin-top:24px}
@@ -119,9 +146,9 @@ footer .btns{justify-content:center;margin-top:24px}
     <h1>하객 에티켓 식전영상<br>스토리보드</h1>
     <p>콘서트 시작 전 안내방송처럼, 신랑·신부가 직접 진행하는 에티켓 영상</p>
     <div class="meta">
-      <span class="chip">신랑 박시욱 ♥ 신부 박예은</span>
-      <span class="chip">2026. 10. 17 (토)</span>
-      <span class="chip">성암아트홀</span>
+      <span class="chip">신랑 OOO ♥ 신부 OOO</span>
+      <span class="chip">0000. 00. 00 (O)</span>
+      <span class="chip">OOO홀</span>
     </div>
   </div>
 </header>
@@ -149,7 +176,7 @@ footer .btns{justify-content:center;margin-top:24px}
       <a class="btn primary" href="https://www.instagram.com/unfold_moment_/" target="_blank" rel="noopener">인스타그램 보러가기 ↗</a>
       <a class="btn" href="https://unfoldmoment.com" target="_blank" rel="noopener">홈페이지 ↗</a>
     </div>
-    <div class="note">문의는 카카오톡에서 <b>@언폴드모먼트</b>를 검색하세요. 저는 2026년 6월 언폴드모먼트 스레드 이벤트에 당첨돼서 이 영상을 제작하게 됐어요.</div>
+    <div class="note">문의는 카카오톡에서 <b>@언폴드모먼트</b>를 검색하세요. 저는 2026년 6월 언폴드모먼트 스레드 이벤트에 당첨돼서 제작하게 됐지만, 결과물이 너무 만족스러워서 꼭 소개해드리고 싶었답니다 🤍</div>
   </div>
 </section>
 
@@ -194,7 +221,7 @@ footer .btns{justify-content:center;margin-top:24px}
       <dt>SFX</dt><dd>웅성거림 → 조명 켜지는 "팟"</dd>
     </dl>
     <div class="caption"><div class="cap-label">자막</div>
-      <p>이제 곧<br>웨딩콘서트가 시작될 예정입니다<br><br><strong>WEDDING CONCERT</strong><small>2026. 10. 17 SAT · 성암아트홀</small></p>
+      <p>이제 곧<br>웨딩콘서트가 시작될 예정입니다<br><br><strong>WEDDING CONCERT</strong><small>0000. 00. 00 · OOO홀</small></p>
     </div>
   </article>
 
@@ -275,7 +302,7 @@ footer .btns{justify-content:center;margin-top:24px}
       </tbody>
     </table>
     <div class="caption"><div class="cap-label">자막</div>
-      <p><strong>④ 식사 안내</strong><small>웨딩콘서트가 끝난 후<br>맛있는 저녁식사가 준비되어 있습니다<br>🍚 맞은편 건물 식당 「대가방」</small></p>
+      <p><strong>④ 식사 안내</strong><small>웨딩콘서트가 끝난 후<br>맛있는 저녁식사가 준비되어 있습니다<br>🍚 맞은편 건물 식당 「OOO」</small></p>
     </div>
     <div class="tip">💡 식당이 건물 밖이라 헷갈리기 쉬워요. 건물 외관이나 간판이 보이는 컷을 한 번 넣으면 훨씬 확실합니다.</div>
   </article>
@@ -305,7 +332,7 @@ footer .btns{justify-content:center;margin-top:24px}
       <dt>BGM</dt><dd>잔잔하게 다운</dd>
     </dl>
     <div class="caption"><div class="cap-label">자막 · 한 줄씩 천천히, 여백 넉넉하게</div>
-      <p>바쁘신 주말, 귀한 걸음으로<br>저희의 웨딩콘서트에 참석해주셔서<br>감사합니다<br><br>웨딩콘서트는<br>잠시 후 5분 뒤에 시작됩니다<small>(소근소근) 🚗 5분 동안 주차 등록을 아직 못하신 분은<br>지금 바로 로비에서 완료해주세요!</small><br><strong>신랑 박시욱 ♥ 신부 박예은</strong><small>2026. 10. 17 · 성암아트홀</small></p>
+      <p>바쁘신 주말, 귀한 걸음으로<br>저희의 웨딩콘서트에 참석해주셔서<br>감사합니다<br><br>웨딩콘서트는<br>잠시 후 5분 뒤에 시작됩니다<small>(소근소근) 🚗 5분 동안 주차 등록을 아직 못하신 분은<br>지금 바로 로비에서 완료해주세요!</small><br><strong>신랑 OOO ♥ 신부 OOO</strong><small>0000. 00. 00 · OOO홀</small></p>
     </div>
   </article>
 </section>
@@ -332,12 +359,57 @@ footer .btns{justify-content:center;margin-top:24px}
   </ol>
 </section>
 
+<section id="download">
+  <div class="label">TEMPLATE</div>
+  <h2>에티켓영상 기획서 양식 다운로드</h2>
+  <p class="lead" style="margin-bottom:24px">위 기획서를 바탕으로 만든 워드 양식이에요. 기본 정보, 콘셉트, 캐릭터, 하객 안내 항목 체크표, 씬별 스토리보드 표가 들어 있어서 회색 예시 문구만 바꿔 쓰면 돼요.</p>
+  <div class="dl">
+    <ul>
+      <li>기본 정보 (예식일 · 장소 · 상영 시점)</li>
+      <li>영상 콘셉트와 레퍼런스</li>
+      <li>신랑·신부 캐릭터 가이드</li>
+      <li>하객 안내 항목 체크표</li>
+      <li>씬별 스토리보드 표 (연출 · SFX · 자막)</li>
+    </ul>
+    <div class="btns">
+      <a class="btn primary" href="etiquette-storyboard-template.docx" download="에티켓영상_기획서_양식.docx">워드 양식 다운로드 (.docx)</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<div class="divider" aria-hidden="true">✦</div>
+
+<section class="wrap ours" id="our-wedding">
+  <div class="label">OUR WEDDING</div>
+  <h2>장기연애 커플의 신기한 결혼식, 웨딩콘서트</h2>
+  <p class="lead">8년 연애 끝에 결혼식을 콘서트로 올렸어요. 준비 과정과 웨딩콘서트 이야기는 인스타그램에서 보실 수 있어요.</p>
+  <div class="ig">
+    <div class="ig-head">
+      <img class="ig-avatar" src="img/profile.jpg" alt="bongbbyu 프로필 사진">
+      <div>
+        <div class="ig-handle">bongbbyu</div>
+        <div class="ig-stats">게시물 <b>26</b> · 팔로워 <b>952</b></div>
+      </div>
+    </div>
+    <div class="ig-name">예봉 | 봉슉쀼의 결혼준비 • 웨딩콘서트</div>
+    <p class="ig-bio">8년차 장기연애 커플의 웨딩콘서트🎤💍<br>나만의 결혼식 너두할수 있어!</p>
+    <div class="ig-grid">
+      <a href="https://www.instagram.com/bongbbyu/reel/DP2PApwk_5k/" target="_blank" rel="noopener"><img src="img/post0.jpg" alt="웨딩콘서트 릴스 1" loading="lazy"></a>
+      <a href="https://www.instagram.com/bongbbyu/reel/DXDOdj2S54c/" target="_blank" rel="noopener"><img src="img/post1.jpg" alt="웨딩콘서트 릴스 2" loading="lazy"></a>
+      <a href="https://www.instagram.com/bongbbyu/reel/Dgc0JqMzQyH/" target="_blank" rel="noopener"><img src="img/post2.jpg" alt="웨딩콘서트 릴스 3" loading="lazy"></a>
+    </div>
+    <div class="btns">
+      <a class="btn primary" href="https://www.instagram.com/bongbbyu/" target="_blank" rel="noopener">@bongbbyu 인스타그램 보러가기 ↗</a>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
     <div class="serif">끝까지 봐주셔서 감사해요 🤍</div>
-    <p>기획서는 자유롭게 참고하셔도 좋아요.<br>영상 제작이 궁금하다면 언폴드모먼트에 문의해보세요.</p>
+    <p>기획서와 양식은 자유롭게 참고하셔도 좋아요.<br>에티켓 영상 제작이 궁금하다면 언폴드모먼트에 문의해보세요.</p>
     <div class="btns">
       <a class="btn primary" href="https://www.instagram.com/unfold_moment_/" target="_blank" rel="noopener">@unfold_moment_ ↗</a>
     </div>
